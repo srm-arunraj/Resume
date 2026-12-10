@@ -2,19 +2,26 @@
 
 Naples, FL 34117 | (916) 936-2786 | arunraj.mn@gmail.com
 
-**Target Role: Principal Data Architect / Database Engineer — Cloud Data Platforms & Modernization**
+**Target Role: Data Architect — Mobile Application Integration**
 
 ## Professional Summary
 
-Results-driven Principal Data Architect and database engineering leader with 17+ years of experience designing, building, and modernizing large-scale data platforms across cloud and on-premises environments. Led enterprise database architecture initiatives in fintech, from high-throughput Azure Cosmos DB platforms supporting millions of active accounts to modernization of decades-old DB2 data platforms. Applies polyglot persistence across Azure Cosmos DB, Azure SQL, Azure Blob Storage, Azure Event Hubs, Amazon RDS PostgreSQL, Snowflake, and Redis based on workload, throughput, and cost requirements.
+Results-driven Principal Data Architect with 17+ years of experience in enterprise architecture, solution design, and application integration across cloud and on-premises environments. Designed .NET APIs deployed on Azure Kubernetes Service (AKS) to integrate mobile applications with enterprise services. Experienced in GraphQL API design, Java integrations, and Python development across data migration, validation, and AI application workloads. Led fintech data platforms and modernization initiatives using Azure Cosmos DB, Azure SQL, Amazon RDS PostgreSQL, Snowflake, and other cloud services.
 
 Expert in multi-billion-record data migrations using Azure Data Factory, custom parallel-processing frameworks, AWS Database Migration Service, and multi-stage ETL pipelines. Experienced across the migration lifecycle, including schema versioning, blue-green compatibility, watermark-driven incremental sync, throughput tuning, production dry runs, row-level reconciliation, and audit-ready validation. Designs relational and NoSQL models for high-throughput workloads by optimizing partition keys, indexing policies, and query patterns.
 
-Builds event-driven and streaming systems with Apache Kafka, Azure Event Hubs, and AWS Step Functions, with additional hands-on experience in MongoDB, Databricks, PySpark, Scala, and master data management (MDM). Delivered AI-native products, including ChatHire, and enterprise RAG implementations on Amazon Bedrock with Titan Embeddings and Claude. Applies deterministic and probabilistic entity resolution, record linkage, deduplication, and survivorship rules to create trusted Customer 360 views. A strategic technical leader with 8+ years in senior and principal roles, defining organization-wide data architecture standards and leading cross-functional delivery. AWS Certified Solutions Architect – Associate and AWS Certified Database – Specialty.
+Builds API-driven and event-driven solutions with .NET, GraphQL, Java, Python, Apache Kafka, Azure Event Hubs, and AWS Step Functions. Developed the Python ChatEngine for ChatHire and enterprise RAG implementations on Amazon Bedrock with Titan Embeddings and Claude. Also brings deep experience in large-scale data migration, relational and NoSQL architecture, MDM, and Customer 360. A strategic technical leader with 8+ years in senior and principal roles, defining organization-wide architecture standards and leading cross-functional delivery. AWS Certified Solutions Architect – Associate and AWS Certified Database – Specialty.
 
 ## Core Skills
 
 - Python, SQL, PySpark, and Apache Spark
+- Mobile application integration through .NET APIs deployed on Azure Kubernetes Service (AKS)
+- API design and integration; GraphQL and AWS AppSync
+- Java application and service integrations; Spring and Apache Camel
+- Python development for data migration, validation, and AI applications
+- Enterprise architecture, solution design, and cross-functional technical leadership
+- React, AWS Amplify, Cognito, and mobile/web application platforms
+- Generative AI, Amazon Bedrock, Titan Embeddings, Claude, and RAG
 - Azure Cosmos DB, Azure SQL, Azure Data Factory, Azure Blob Storage, and Azure Event Hubs
 - Amazon RDS PostgreSQL, AWS DMS, AWS Step Functions, AWS Glue, EMR, and Lake Formation
 - Entity resolution, identity matching, record linkage, deduplication, and survivorship
@@ -35,6 +42,8 @@ Builds event-driven and streaming systems with Apache Kafka, Azure Event Hubs, a
 **Green Dot Corporation — Naples, FL** | 06/2026 - Present
 
 - Design and develop multi-stack Azure Data Factory pipelines to migrate data from on-premises platforms to Azure.
+- Designed and integrated .NET-based APIs deployed on AKS to connect mobile applications with enterprise services and data.
+- Built custom Python tools for large-scale data migration and validation.
 - Pioneered a Generative AI practice for pipeline generation, achieving 95%+ issue detection before production.
 - Developed AI pipelines to ingest existing code, modernize it, and migrate applications to a newer platform deployed on AWS.
 - Automated exception reporting and remediation for unmatched records, duplicates, key conflicts, and failed transformations.
@@ -49,6 +58,8 @@ Builds event-driven and streaming systems with Apache Kafka, Azure Event Hubs, a
 **Ameren Services — Naples, FL** | 12/2024 - 06/2026
 
 - Led the migration of a mission-critical legacy IBM DB2 z/OS platform to Amazon RDS PostgreSQL, defining phased cutovers for high-volume fintech workloads with minimal disruption.
+- Designed and integrated .NET-based APIs deployed on AKS to connect mobile applications with enterprise services and data.
+- Built custom Python tools for migration processing, data validation, reconciliation, and exception handling.
 - Designed AWS DMS full-load and CDC pipelines for near-zero-downtime transition and transactional consistency.
 - Built row-level hash reconciliation between DB2 and PostgreSQL, with automated record-count, key, hash, and exception quality gates before, during, and after migration.
 - Developed DB2-to-PostgreSQL mappings for data-type compatibility, schema normalization, and referential integrity.
@@ -62,8 +73,9 @@ Builds event-driven and streaming systems with Apache Kafka, Azure Event Hubs, a
 **Fourth Technologies Inc — Naples, FL** | 09/2024 - 12/2024
 
 - Designed and delivered ChatHire, an AI-powered hiring platform using React and AWS Amplify.
+- Built the core AI ChatEngine in Python and integrated it with the application workflow.
 - Implemented AI-first job workflows combining structured hiring data with context-aware recruiter interactions.
-- Built job-position CRUD and data orchestration with Amplify DataStore and GraphQL models.
+- Built job-position CRUD and data orchestration with Amplify DataStore and GraphQL models, integrating the React application with backend services.
 - Designed typed AppSync GraphQL schemas with required and optional attributes and list-based skills mappings.
 - Integrated AppSync, Cognito, IAM, and S3 to support authenticated and guest workflows.
 - Established a serverless, cost-efficient AppSync and DynamoDB on-demand foundation for AI feature rollout and variable traffic.
@@ -73,6 +85,7 @@ Builds event-driven and streaming systems with Apache Kafka, Azure Event Hubs, a
 **Amazon Web Services Inc — Naples, FL** | 02/2022 - 09/2024
 
 - Led migrations across Snowflake and other platforms while maintaining 99.9% uptime; used AWS Lake Formation to govern customer and master data and preserve integrity for Customer 360.
+- Developed Java-based integrations and custom Python tools for data migration and validation.
 - Developed PySpark ETL solutions for DB2 and other legacy platforms using AWS Step Functions, Aurora PostgreSQL, Amazon DataZone, EMR, Apache Iceberg, AWS Glue, and Snowflake, reducing migration time by 30% and operational downtime by 20%.
 - Architected Snowflake Customer 360 and MDM platforms with Lake Formation governance, entity models, identity keys, cross-source mappings, survivorship rules, and data-quality controls, improving system efficiency by 25%.
 - Designed entity-resolution models for identity matching, record linkage, and deduplication using deterministic matching and standardized attributes; improved query speed by 50% and reduced storage by 20%.
@@ -103,7 +116,7 @@ Builds event-driven and streaming systems with Apache Kafka, Azure Event Hubs, a
 **ESPN — Bristol, FL** | 06/2015 - 12/2016
 
 - Architected MongoDB collections, documents, shards, and database structures for Oracle-to-MongoDB migration, improving scalability and performance by 30%.
-- Developed REST APIs and ExtJS pages for MongoDB data access, improving user interaction and retrieval times by 25%.
+- Developed internal Java tools using MongoDB and ExtJS to share broadcasting details across teams; also built REST APIs and web pages for data access.
 - Extracted Oracle data with PL/SQL, converted it to JSON, and imported it into MongoDB with validation, reducing migration errors by 20%.
 - Tuned Oracle Forms and Reports 11g, improving system performance by 35% while maintaining 99.9% report accuracy.
 
@@ -113,7 +126,7 @@ Builds event-driven and streaming systems with Apache Kafka, Azure Event Hubs, a
 
 - Led architecture and development of high-performance MongoDB environments, including MongoDB shards and zero-data-loss designs.
 - Performed MS SQL Server-to-Oracle, Oracle-to-MongoDB, and DB2-to-MongoDB migrations with integrity validation and optimized workflows.
-- Developed Java, Spring, Camel, and Node.js applications and APIs for operational data access.
+- Developed the Total Cost Estimator application and Java, Spring, Camel, and Node.js APIs for operational data access.
 - Executed ETL workflows with PL/SQL and Informatica and improved processing speed by 50%.
 - Designed logical and physical database layouts and complex business rules using JBoss Drools.
 
@@ -130,6 +143,8 @@ Builds event-driven and streaming systems with Apache Kafka, Azure Event Hubs, a
 **Suntec Business Solutions — Thiruvananthapuram, India** | 07/2008 - 12/2010
 
 - Delivered enterprise applications through the full software development lifecycle.
+- Developed a Java billing engine to reconcile data across banking, telecom, and fleet domains.
+- Built Java tools for electronic payment processing and reconciliation.
 - Developed Oracle PL/SQL procedures, functions, triggers, and tuning solutions.
 - Built Struts/JSP interfaces and data access components for Oracle persistence.
 - Improved database retrieval and application response times.
