@@ -2,94 +2,110 @@
 
 Naples, FL 34117 | (916) 936-2786 | arunraj.mn@gmail.com
 
-**Target Role: Senior Data Engineer / Data Architect - Customer 360 & Identity Resolution**
+**Target Role: Principal Data Architect / Database Engineer — Cloud Data Platforms & Modernization**
 
 ## Professional Summary
 
-Principal Data Architect and database engineering leader with 17+ years of experience designing and modernizing large-scale customer, master data, and analytical platforms across cloud and on-premises environments. Strong record of building master data management (MDM) solutions, consolidating fragmented source records, designing data quality and reconciliation frameworks, and delivering high-volume SQL, Python, PySpark, ETL, streaming, and migration workloads.
+Results-driven Principal Data Architect and database engineering leader with 17+ years of experience designing, building, and modernizing large-scale data platforms across cloud and on-premises environments. Led enterprise database architecture initiatives in fintech, from high-throughput Azure Cosmos DB platforms supporting millions of active accounts to modernization of decades-old DB2 data platforms. Applies polyglot persistence across Azure Cosmos DB, Azure SQL, Azure Blob Storage, Azure Event Hubs, Amazon RDS PostgreSQL, Snowflake, and Redis based on workload, throughput, and cost requirements.
 
-Experienced in developing Customer 360-style foundations by matching and harmonizing entity data from heterogeneous systems, applying deterministic and probabilistic reconciliation principles, validating record-level parity, and publishing trusted dimensions to downstream applications. Hands-on with Apache Spark and PySpark in Databricks and AWS EMR, Python, SQL, PostgreSQL, Databricks, Kafka, Snowflake, MongoDB, Cassandra, Oracle, DB2, and modern cloud data services.
+Expert in multi-billion-record data migrations using Azure Data Factory, custom parallel-processing frameworks, AWS Database Migration Service, and multi-stage ETL pipelines. Experienced across the migration lifecycle, including schema versioning, blue-green compatibility, watermark-driven incremental sync, throughput tuning, production dry runs, row-level reconciliation, and audit-ready validation. Designs relational and NoSQL models for high-throughput workloads by optimizing partition keys, indexing policies, and query patterns.
 
-Proven leader for architecture standards, data modeling, partitioning, performance tuning, governance, and cross-functional delivery. AWS Certified Solutions Architect – Associate and AWS Certified Database – Specialty.
+Builds event-driven and streaming systems with Apache Kafka, Azure Event Hubs, and AWS Step Functions, with additional hands-on experience in MongoDB, Databricks, PySpark, Scala, and master data management (MDM). Delivered AI-native products, including ChatHire, and enterprise RAG implementations on Amazon Bedrock with Titan Embeddings and Claude. Applies deterministic and probabilistic entity resolution, record linkage, deduplication, and survivorship rules to create trusted Customer 360 views. A strategic technical leader with 8+ years in senior and principal roles, defining organization-wide data architecture standards and leading cross-functional delivery. AWS Certified Solutions Architect – Associate and AWS Certified Database – Specialty.
 
 ## Core Skills
 
 - Python, SQL, PySpark, and Apache Spark
-- Entity resolution concepts, identity matching, record linkage, and deduplication
-- Deterministic and probabilistic matching, fuzzy matching concepts, and ML-assisted data quality
+- Azure Cosmos DB, Azure SQL, Azure Data Factory, Azure Blob Storage, and Azure Event Hubs
+- Amazon RDS PostgreSQL, AWS DMS, AWS Step Functions, AWS Glue, EMR, and Lake Formation
+- Entity resolution, identity matching, record linkage, deduplication, and survivorship
+- Deterministic and probabilistic matching, fuzzy comparisons, reconciliation, and data quality
 - Customer 360 and Master Data Management (MDM)
-- Pandas and NumPy
-- Scikit-learn concepts and data preparation
-- ETL, ELT, data migration, CDC, and reconciliation
-- Apache Kafka, Azure Event Hub, AWS DMS, AWS Glue, AWS Step Functions
-- Databricks, EMR, Snowflake, PostgreSQL, Azure SQL, DB2, Oracle
-- GCP, BigQuery, Dataflow, and Vertex AI exposure
+- Multi-billion-record ETL, data migration, CDC, validation, and reconciliation
+- Apache Kafka, Apache Storm, Databricks, EMR, Snowflake, and Apache Iceberg
+- PostgreSQL, DB2, Oracle, SQL Server, MongoDB, Cassandra, and Redis
 - Data modeling, partitioning, indexing, query optimization, and performance tuning
-- AWS Lake Formation, IAM, lineage, governance, and access control
-- RAG and Generative AI integration using Amazon Bedrock, Titan, and Claude
+- Data architecture standards, schema design, data contracts, and migration governance
+- AWS Lake Formation, IAM, lineage, audit, and access control
+- RAG and Generative AI using Amazon Bedrock, Titan Embeddings, and Claude
 
 ## Work History
 
-### Data Architect
+### Principal Data Architect
 
-**Green Dot Corporation — Naples, FL** | 01/2025 - Present
+**Green Dot Corporation — Naples, FL** | 06/2026 - Present
 
-- Architected and delivered a mission-critical migration of IBM DB2 z/OS data to Amazon RDS PostgreSQL for high-volume fintech customer and transaction workloads.
-- Designed AWS DMS full-load and CDC pipelines to achieve near-zero-downtime cutover while preserving transactional consistency.
-- Built a scalable reconciliation framework using row-level hash generation and key-level comparison to validate migration completeness and prove parity between source and target records.
-- Implemented record counts, key-level checks, hash validation, exception reporting, and data-quality gates across pre-migration, in-flight, and post-cutover stages.
-- Developed DB2-to-PostgreSQL transformation logic for normalization, data type compatibility, referential integrity, and legacy dataset preservation.
-- Tuned DMS parallel loading, table mappings, LOB handling, commit behavior, retries, and error controls to improve throughput and repeatability across migration waves.
-- Authored cutover runbooks, rollback plans, and operational monitoring for replication lag, task health, and drift detection.
-- Designed complex Azure Data Factory pipelines and AI-assisted pipeline modernization patterns for migrating and transforming enterprise data at scale.
-- Pioneered a Generative AI practice that improved issue detection and pipeline quality by 95%+ before production.
+- Design and develop multi-stack Azure Data Factory pipelines to migrate data from on-premises platforms to Azure.
+- Pioneered a Generative AI practice for pipeline generation, achieving 95%+ issue detection before production.
+- Developed AI pipelines to ingest existing code, modernize it, and migrate applications to a newer platform deployed on AWS.
+- Automated exception reporting and remediation for unmatched records, duplicates, key conflicts, and failed transformations.
+- Designed deterministic and probabilistic reconciliation frameworks using keys, normalized attributes, hashes, fuzzy comparisons, and exception processing.
+- Built repeatable row-level validation, drift detection, lineage, and audit-ready reporting across billions of source and target records.
+- Set enterprise migration standards for schema normalization, referential integrity, data contracts, transformation governance, and rollback procedures.
+- Defined partitioning, parallel-load, commit, recovery, retry, and throughput strategies for large-scale migrations.
+- Led technical decisions across application, QA, operations, security, and data-governance teams, resolving cross-system identifier inconsistencies.
+
+### Principal Data Architect
+
+**Ameren Services — Naples, FL** | 12/2024 - 06/2026
+
+- Led the migration of a mission-critical legacy IBM DB2 z/OS platform to Amazon RDS PostgreSQL, defining phased cutovers for high-volume fintech workloads with minimal disruption.
+- Designed AWS DMS full-load and CDC pipelines for near-zero-downtime transition and transactional consistency.
+- Built row-level hash reconciliation between DB2 and PostgreSQL, with automated record-count, key, hash, and exception quality gates before, during, and after migration.
+- Developed DB2-to-PostgreSQL mappings for data-type compatibility, schema normalization, and referential integrity.
+- Tuned DMS parallel load, table mappings, LOB handling, commit behavior, retries, and error controls across migration waves.
+- Authored production cutover runbooks, rollback plans, and monitoring standards for replication lag, task health, and data drift.
+- Established migration standards, sign-off criteria, and audit-ready documentation with application, QA, and operations teams.
+- Developed AI pipelines to modernize existing code and migrate applications to a newer platform deployed on AWS.
 
 ### Data Architect (NoSQL)
 
 **Fourth Technologies Inc — Naples, FL** | 09/2024 - 12/2024
 
 - Designed and delivered ChatHire, an AI-powered hiring platform using React and AWS Amplify.
-- Built structured job, candidate, and skills data models using AppSync GraphQL and DynamoDB through Amplify.
-- Integrated typed entities, required attributes, and list-based skills metadata to improve data quality and retrieval relevance.
-- Implemented secure AppSync, Cognito, IAM, and S3 architecture for application workflows and metadata-rich data structures.
-- Established a serverless, cost-efficient foundation suitable for incremental GenAI feature delivery and variable workloads.
+- Implemented AI-first job workflows combining structured hiring data with context-aware recruiter interactions.
+- Built job-position CRUD and data orchestration with Amplify DataStore and GraphQL models.
+- Designed typed AppSync GraphQL schemas with required and optional attributes and list-based skills mappings.
+- Integrated AppSync, Cognito, IAM, and S3 to support authenticated and guest workflows.
+- Established a serverless, cost-efficient AppSync and DynamoDB on-demand foundation for AI feature rollout and variable traffic.
 
 ### Data Architect (NoSQL)
 
 **Amazon Web Services Inc — Naples, FL** | 02/2022 - 09/2024
 
-- Led large-scale database and platform migrations, including Snowflake and monolithic legacy database modernization, while maintaining 99.9% availability.
-- Developed custom ETL solutions for migrating from DB2 and legacy platforms using AWS Step Functions, Aurora PostgreSQL, AWS EMR, Apache Iceberg, and AWS Glue.
-- Used PySpark and Python to build distributed transformation workflows, reducing migration time by 30% and operational downtime by 20%.
-- Designed governed Snowflake and AWS Lake Formation architectures with IAM-based access control, secure data zones, lineage, and compliance controls.
-- Optimized Snowflake data models, storage, indexing, and query execution, achieving 50% faster queries and 20% storage savings.
-- Built capacity planning and growth forecasts using integrated data analytics to support 30% annual user growth.
-- Pioneered RAG implementations with Amazon Titan and Claude to improve secure, data-grounded information retrieval and decision workflows.
-- Mentored engineers in database design, data governance, performance tuning, and secure cloud data access.
+- Led migrations across Snowflake and other platforms while maintaining 99.9% uptime; used AWS Lake Formation to govern customer and master data and preserve integrity for Customer 360.
+- Developed PySpark ETL solutions for DB2 and other legacy platforms using AWS Step Functions, Aurora PostgreSQL, Amazon DataZone, EMR, Apache Iceberg, AWS Glue, and Snowflake, reducing migration time by 30% and operational downtime by 20%.
+- Architected Snowflake Customer 360 and MDM platforms with Lake Formation governance, entity models, identity keys, cross-source mappings, survivorship rules, and data-quality controls, improving system efficiency by 25%.
+- Designed entity-resolution models for identity matching, record linkage, and deduplication using deterministic matching and standardized attributes; improved query speed by 50% and reduced storage by 20%.
+- Processed customer and household data with EMR, PySpark, and Snowflake to create unified profiles and improve downstream data quality.
+- Pioneered Amazon Bedrock RAG solutions using Titan and Claude Sonnet with governed Customer 360 and MDM data, improving information retrieval and content generation by 15% and accelerating decision workflows by 10%.
+- Established Lake Formation policies, IAM controls, identity attributes, and audit processes, maintaining 99.8% compliance with data-governance requirements.
+- Documented scalable Snowflake architectures that improved deployment speed by 40%, supported 2x user growth, and protected sensitive identity data.
+- Forecast storage and processing needs for 30% annual customer-data growth; mentored teams on database design, identity governance, entity resolution, and data quality.
 
 ### Lead Data Architect
 
 **Foot Locker — Brooksville, FL** | 03/2017 - 02/2022
 
-- Led data migration from legacy DB2 systems and developed high-performance ETL pipelines using Python, PySpark, and Scala in Databricks.
-- Converted product and master data into a PostgreSQL-based Master Data Management system, reducing processing time by 35% and improving data accuracy by 20%.
-- Designed a global MDM solution that matched products from heterogeneous source systems into a unified enterprise product identity.
-- Implemented product matching and consolidation across source systems, improving inventory reconciliation speed by 15% and cross-system data consistency by 25%.
-- Published trusted matched records to downstream systems through Kafka-based real-time pipelines, ensuring enterprise-wide consistency.
-- Designed entity and identifier models, partitioning strategies, and downstream publication patterns for a Customer 360-style enterprise data foundation.
-- Delivered a structured Azure Cosmos DB API evaluation and API selection framework for Cassandra, MongoDB, and NoSQL workloads.
-- Tuned database models and applications, improving system efficiency by 40% and reducing query execution time by 50%.
-- Architected REST APIs and event-driven integrations for reliable real-time data distribution and database updates.
+- Led DB2-to-PostgreSQL MDM migration using Python, PySpark, and Scala in Databricks, reducing processing time by 35% and improving data accuracy by 20%.
+- Designed global product MDM to match products across source systems, improving inventory reconciliation speed by 15% and data consistency by 25%.
+- Published matched product data to downstream systems through Kafka pipelines, improving system reliability by 30%.
+- Evaluated Cassandra workloads across Azure Cosmos DB Cassandra, MongoDB, and NoSQL APIs, comparing access patterns, query flexibility, throughput, cost, and operational complexity.
+- Defined and delivered an organization-adopted Cosmos DB API selection framework; mapped wide-column workloads to Cassandra API, document use cases to MongoDB API, and high-throughput OLTP workloads to NoSQL API.
+- Ran proof-of-concept migrations across the three APIs to validate model transformation, partition-key alignment, consistency trade-offs, and RU consumption for the production roadmap.
+- Tuned database and application performance, improving efficiency by 40% and reducing query execution times by 50%.
+- Designed scalable data models supporting 2x user growth while maintaining 99.8% uptime.
+- Developed Drools business validations and REST APIs, reducing business-logic errors by 20% and improving rule execution speed by 30%.
+- Processed Kafka messages with Apache Storm for real-time database updates, reducing data lag by 40% and increasing throughput by 25%.
+- Delivered mobile and web applications with OutSystems and PowerApps, improving workforce productivity by 20%.
 
 ### Software Developer
 
 **ESPN — Bristol, FL** | 06/2015 - 12/2016
 
-- Architected MongoDB collections and document models for large-scale Oracle-to-MongoDB migration.
-- Converted Oracle records to JSON and validated migrated collections, reducing data errors by 20%.
-- Designed MongoDB shard and partition strategies for scalability, performance, and 100% migration consistency.
-- Developed REST APIs for real-time data access and transaction processing.
-- Tuned Oracle Forms and reports using Oracle Reports 11g, improving system performance by 35%.
+- Architected MongoDB collections, documents, shards, and database structures for Oracle-to-MongoDB migration, improving scalability and performance by 30%.
+- Developed REST APIs and ExtJS pages for MongoDB data access, improving user interaction and retrieval times by 25%.
+- Extracted Oracle data with PL/SQL, converted it to JSON, and imported it into MongoDB with validation, reducing migration errors by 20%.
+- Tuned Oracle Forms and Reports 11g, improving system performance by 35% while maintaining 99.9% report accuracy.
 
 ### Computer Programmer
 
